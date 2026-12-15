@@ -1,0 +1,6 @@
+{
+  "name": "УютДом",
+  "description": "Приложение для поиска и аренды квартир: каталог с фильтрами, избранное, публикация объявлений, запись на просмотр с напоминаниями и конвертация валют.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

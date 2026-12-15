@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">УютДом</string>
+    <string name="nav_catalog">Каталог</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_add">Выложить</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="notification_channel_name">Напоминания о просмотрах</string>
+    <string name="notification_channel_desc">Уведомления о запланированных просмотрах квартир</string>
+</resources>
